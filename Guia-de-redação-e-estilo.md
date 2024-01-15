@@ -1,5 +1,3 @@
-# Guia de redação e estilo #
-
 ## Redação e vocabulário ##
 
 Algumas boas práticas que devemos adotar nas produções de texto deste projeto de pesquisa. As normas específicas dos periódicos, naturalmente, se sobrepõem às nossas preferências.
