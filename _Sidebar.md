@@ -1,5 +1,7 @@
 ### Sumário
 
-1. [Fluxogramas](fluxogramas.md)
-2. [Redação e estilo](estilo.md)
-3. [Recursos](recursos.md)
+[Início](Home)
+
+1. [Fluxogramas](Fluxogramas)
+2. [Redação e estilo](Guia-de-redação-e-estilo)
+3. [Recursos](Recursos)
