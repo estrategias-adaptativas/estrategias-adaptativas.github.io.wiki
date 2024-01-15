@@ -1,9 +1,9 @@
 ## Sumário ##
 
-1. [Ensaio Teórico e Diplomação](#Ensaio-Teórico-e-Diplomação)
-2. [Mestrado](#Mestrado)
-3. [Doutorado com estágio no exterior](#Doutorado-com-estágio-no-exterior)
-4. [Doutorado sem estágio no exterior](#Doutorado-sem-estágio-no-exterior)
+1. [Ensaio Teórico e Diplomação](#ensaio-teórico-e-diplomação)
+2. [Mestrado](#mestrado)
+3. [Doutorado com estágio no exterior](#doutorado-com-estágio-no-exterior)
+4. [Doutorado sem estágio no exterior](#doutorado-sem-estágio-no-exterior)
 
 ## Ensaio Teórico e Diplomação ##
 
