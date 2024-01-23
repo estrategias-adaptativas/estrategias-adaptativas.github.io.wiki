@@ -35,7 +35,7 @@ No texto corrido, números formados por uma única palavra (ou uma palavra + ord
 Legendas de figuras
 </dt>
 <dd>
-Seguir o padrão Getty de boas práticas e o [manual de estilo da Wikipédia](https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Captions). Via de regra, adotar a seguinte estrutura: [Autor da obra representada], [descrição sucinta da obra representada] [(data de criação ou construção)], [tomada de vista, por exemplo: fachada, nave principal, planta do térreo, etc.]. Foto [ou desenho, etc.]: [Autor da foto ou representação] [(data da representação)]. Fonte: [Bibliografia, arquivo ou acervo pessoal, se for o caso]
+Seguir o padrão Getty de boas práticas e o <a href="https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Captions">manual de estilo da Wikipédia</a>. Via de regra, adotar a seguinte estrutura: [Autor da obra representada], [descrição sucinta da obra representada] [(data de criação ou construção)], [tomada de vista, por exemplo: fachada, nave principal, planta do térreo, etc.]. Foto [ou desenho, etc.]: [Autor da foto ou representação] [(data da representação)]. Fonte: [Bibliografia, arquivo ou acervo pessoal, se for o caso]
 </dd>
 
 <dt>
